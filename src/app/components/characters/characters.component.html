@@ -1,0 +1,16 @@
+<div *ngIf="loading">Cargando personajes...</div>
+
+<div class="container mt-3" *ngIf="!loading">
+  <div class="row">
+    <div class="col-12 col-sm-6 col-md-4 col-lg-3 mb-4" *ngFor="let c of characters">
+      <div class="card simpson-card h-100">
+        <img [src]="'https://cdn.thesimpsonsapi.com/500' + c.portrait_path" class="card-img-top" alt="{{c.name}}">
+        <div class="card-body">
+          <h5 class="card-title">{{c.name}}</h5>
+          <p class="card-text mb-1">Status: {{c.status}}</p>
+          <p class="card-text">Género: {{c.gender}}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

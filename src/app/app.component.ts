@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component , signal} from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Characters } from "./components/characters/characters";
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ Characters],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  title = 'UI-Angular';
+  protected readonly title = signal('The simpsons API');
 }
